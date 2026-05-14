@@ -1,0 +1,162 @@
+2026-02-11 15:45:58 | INFO     | app.core.logger:setup_logger:33 - Logger initialized with level: DEBUG
+2026-02-11 15:45:58 | INFO     | app.core.logger:<module>:7 - Bot started... System initializing.
+2026-02-11 15:46:08 | INFO     | app.api.routes:send_message_handler:20 - Получен запрос на отправку (срез): test2
+2026-02-11 15:46:09 | ERROR    | asyncio:default_exception_handler:1833 - Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x1083448c0>
+2026-02-11 15:46:09 | ERROR    | asyncio:default_exception_handler:1833 - Unclosed connector
+connections: ['deque([(<aiohttp.client_proto.ResponseHandler object at 0x108f6cc50>, 16932.864410041)])']
+connector: <aiohttp.connector.TCPConnector object at 0x108f41820>
+2026-02-11 15:46:09 | INFO     | app.api.routes:send_message_handler:25 - Успешно отправлено: test2
+2026-02-11 15:46:37 | INFO     | app.core.logger:setup_logger:33 - Logger initialized with level: DEBUG
+2026-02-11 15:46:37 | INFO     | app.core.logger:<module>:7 - Bot started... System initializing.
+2026-02-11 15:54:11 | INFO     | app.core.logger:setup_logger:33 - Logger initialized with level: DEBUG
+2026-02-11 15:54:11 | INFO     | app.core.logger:<module>:8 - Bot started... System initializing.
+2026-02-11 15:54:18 | INFO     | app.api.routes:send_message_handler:20 - Получен запрос на отправку (срез): test2
+2026-02-11 15:54:19 | ERROR    | asyncio:default_exception_handler:1833 - Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x108195430>
+2026-02-11 15:54:19 | ERROR    | asyncio:default_exception_handler:1833 - Unclosed connector
+connections: ['deque([(<aiohttp.client_proto.ResponseHandler object at 0x1081c09b0>, 17422.633820916)])']
+connector: <aiohttp.connector.TCPConnector object at 0x108008dd0>
+2026-02-11 15:54:19 | INFO     | app.api.routes:send_message_handler:25 - Успешно отправлено: test2
+2026-02-11 15:59:06 | INFO     | app.core.logger:setup_logger:33 - Logger initialized with level: DEBUG
+2026-02-11 15:59:06 | INFO     | app.core.logger:<module>:11 - Bot started... System initializing.
+2026-02-11 15:59:11 | INFO     | app.api.routes:send_message_handler:20 - Получен запрос на отправку (срез): test2
+2026-02-11 15:59:12 | ERROR    | asyncio:default_exception_handler:1833 - Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x104f054f0>
+2026-02-11 15:59:12 | ERROR    | asyncio:default_exception_handler:1833 - Unclosed connector
+connections: ['deque([(<aiohttp.client_proto.ResponseHandler object at 0x104f92810>, 17715.77338025)])']
+connector: <aiohttp.connector.TCPConnector object at 0x104fa1af0>
+2026-02-11 15:59:12 | INFO     | app.api.routes:send_message_handler:25 - Успешно отправлено: test2
+2026-02-11 15:59:15 | INFO     | app.api.routes:send_message_handler:20 - Получен запрос на отправку (срез): test2
+2026-02-11 15:59:15 | ERROR    | root:send_to_group:17 - Ошибка при отправке: Telegram server says - Flood control exceeded on method 'Close'. Retry in 599 seconds.
+Original description: Too Many Requests: retry after 599
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-02-11 15:59:15 | ERROR    | asyncio:default_exception_handler:1833 - Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x104fa1700>
+2026-02-11 15:59:15 | ERROR    | asyncio:default_exception_handler:1833 - Unclosed connector
+connections: ['deque([(<aiohttp.client_proto.ResponseHandler object at 0x104f929f0>, 17719.09904275)])']
+connector: <aiohttp.connector.TCPConnector object at 0x104fa1f70>
+2026-02-11 15:59:15 | INFO     | app.api.routes:send_message_handler:25 - Успешно отправлено: test2
+2026-02-11 15:59:15 | INFO     | app.api.routes:send_message_handler:20 - Получен запрос на отправку (срез): test2
+2026-02-11 15:59:15 | ERROR    | root:send_to_group:17 - Ошибка при отправке: Telegram server says - Flood control exceeded on method 'Close'. Retry in 599 seconds.
+Original description: Too Many Requests: retry after 599
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-02-11 15:59:15 | ERROR    | asyncio:default_exception_handler:1833 - Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x104fa2ba0>
+2026-02-11 15:59:15 | ERROR    | asyncio:default_exception_handler:1833 - Unclosed connector
+connections: ['deque([(<aiohttp.client_proto.ResponseHandler object at 0x104f92b70>, 17719.565559625)])']
+connector: <aiohttp.connector.TCPConnector object at 0x104fa1970>
+2026-02-11 15:59:15 | INFO     | app.api.routes:send_message_handler:25 - Успешно отправлено: test2
+2026-02-11 15:59:16 | INFO     | app.api.routes:send_message_handler:20 - Получен запрос на отправку (срез): test2
+2026-02-11 15:59:16 | ERROR    | root:send_to_group:17 - Ошибка при отправке: Telegram server says - Flood control exceeded on method 'Close'. Retry in 599 seconds.
+Original description: Too Many Requests: retry after 599
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-02-11 15:59:16 | ERROR    | asyncio:default_exception_handler:1833 - Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x104fa1910>
+2026-02-11 15:59:16 | ERROR    | asyncio:default_exception_handler:1833 - Unclosed connector
+connections: ['deque([(<aiohttp.client_proto.ResponseHandler object at 0x104f92b10>, 17719.972525125)])']
+connector: <aiohttp.connector.TCPConnector object at 0x104fa2c30>
+2026-02-11 15:59:16 | INFO     | app.api.routes:send_message_handler:25 - Успешно отправлено: test2
+2026-02-11 15:59:16 | INFO     | app.api.routes:send_message_handler:20 - Получен запрос на отправку (срез): test2
+2026-02-11 15:59:16 | ERROR    | root:send_to_group:17 - Ошибка при отправке: Telegram server says - Flood control exceeded on method 'Close'. Retry in 598 seconds.
+Original description: Too Many Requests: retry after 598
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-02-11 15:59:16 | ERROR    | asyncio:default_exception_handler:1833 - Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x104fa1a60>
+2026-02-11 15:59:16 | ERROR    | asyncio:default_exception_handler:1833 - Unclosed connector
+connections: ['deque([(<aiohttp.client_proto.ResponseHandler object at 0x104f92e10>, 17720.222286125)])']
+connector: <aiohttp.connector.TCPConnector object at 0x104fa2ba0>
+2026-02-11 15:59:16 | INFO     | app.api.routes:send_message_handler:25 - Успешно отправлено: test2
+2026-02-11 15:59:16 | INFO     | app.api.routes:send_message_handler:20 - Получен запрос на отправку (срез): test2
+2026-02-11 15:59:20 | ERROR    | root:send_to_group:17 - Ошибка при отправке: Telegram server says - Flood control exceeded on method 'Close'. Retry in 595 seconds.
+Original description: Too Many Requests: retry after 595
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-02-11 15:59:20 | ERROR    | asyncio:default_exception_handler:1833 - Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x104fa2090>
+2026-02-11 15:59:20 | ERROR    | asyncio:default_exception_handler:1833 - Unclosed connector
+connections: ['deque([(<aiohttp.client_proto.ResponseHandler object at 0x104f92e70>, 17723.75895975)])']
+connector: <aiohttp.connector.TCPConnector object at 0x104fa2c30>
+2026-02-11 15:59:20 | INFO     | app.api.routes:send_message_handler:25 - Успешно отправлено: test2
+2026-02-11 16:01:39 | INFO     | app.core.logger:setup_logger:33 - Logger initialized with level: DEBUG
+2026-02-11 16:01:39 | INFO     | app.core.logger:<module>:11 - Bot started... System initializing.
+2026-02-11 16:01:44 | INFO     | app.api.routes:send_message_handler:25 - Получен запрос на отправку (срез): test2
+2026-02-11 16:01:44 | ERROR    | root:send_to_group:17 - Ошибка при отправке: Telegram server says - Flood control exceeded on method 'Close'. Retry in 450 seconds.
+Original description: Too Many Requests: retry after 450
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-02-11 16:01:44 | ERROR    | asyncio:default_exception_handler:1833 - Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x12474f410>
+2026-02-11 16:01:44 | ERROR    | asyncio:default_exception_handler:1833 - Unclosed connector
+connections: ['deque([(<aiohttp.client_proto.ResponseHandler object at 0x1247ba930>, 17868.208136875)])']
+connector: <aiohttp.connector.TCPConnector object at 0x1246ef290>
+2026-02-11 16:01:44 | INFO     | app.api.routes:send_message_handler:30 - Успешно отправлено: test2
+2026-02-11 16:01:45 | INFO     | app.api.routes:send_message_handler:25 - Получен запрос на отправку (срез): test2
+2026-02-11 16:01:45 | ERROR    | root:send_to_group:17 - Ошибка при отправке: Telegram server says - Flood control exceeded on method 'Close'. Retry in 450 seconds.
+Original description: Too Many Requests: retry after 450
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-02-11 16:01:45 | ERROR    | asyncio:default_exception_handler:1833 - Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x1247c9b80>
+2026-02-11 16:01:45 | ERROR    | asyncio:default_exception_handler:1833 - Unclosed connector
+connections: ['deque([(<aiohttp.client_proto.ResponseHandler object at 0x1247b9af0>, 17868.829398166)])']
+connector: <aiohttp.connector.TCPConnector object at 0x1247c9700>
+2026-02-11 16:01:45 | INFO     | app.api.routes:send_message_handler:30 - Успешно отправлено: test2
+2026-02-11 16:01:45 | INFO     | app.api.routes:send_message_handler:25 - Получен запрос на отправку (срез): test2
+2026-02-11 16:01:45 | ERROR    | root:send_to_group:17 - Ошибка при отправке: Telegram server says - Flood control exceeded on method 'Close'. Retry in 449 seconds.
+Original description: Too Many Requests: retry after 449
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-02-11 16:01:45 | ERROR    | asyncio:default_exception_handler:1833 - Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x1247c9880>
+2026-02-11 16:01:45 | ERROR    | asyncio:default_exception_handler:1833 - Unclosed connector
+connections: ['deque([(<aiohttp.client_proto.ResponseHandler object at 0x1247ba5d0>, 17869.46810975)])']
+connector: <aiohttp.connector.TCPConnector object at 0x1247c9fa0>
+2026-02-11 16:01:45 | INFO     | app.api.routes:send_message_handler:30 - Успешно отправлено: test2
+2026-02-11 16:01:46 | INFO     | app.api.routes:send_message_handler:25 - Получен запрос на отправку (срез): test2
+2026-02-11 16:01:47 | ERROR    | root:send_to_group:17 - Ошибка при отправке: Telegram server says - Flood control exceeded on method 'Close'. Retry in 448 seconds.
+Original description: Too Many Requests: retry after 448
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-02-11 16:01:47 | ERROR    | asyncio:default_exception_handler:1833 - Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x1247c9550>
+2026-02-11 16:01:47 | ERROR    | asyncio:default_exception_handler:1833 - Unclosed connector
+connections: ['deque([(<aiohttp.client_proto.ResponseHandler object at 0x1247bb290>, 17870.693949791)])']
+connector: <aiohttp.connector.TCPConnector object at 0x1247cb590>
+2026-02-11 16:01:47 | INFO     | app.api.routes:send_message_handler:30 - Успешно отправлено: test2
+2026-02-11 16:01:47 | INFO     | app.api.routes:send_message_handler:25 - Получен запрос на отправку (срез): test2
+2026-02-11 16:01:47 | ERROR    | root:send_to_group:17 - Ошибка при отправке: Telegram server says - Flood control exceeded on method 'Close'. Retry in 448 seconds.
+Original description: Too Many Requests: retry after 448
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-02-11 16:01:47 | ERROR    | asyncio:default_exception_handler:1833 - Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x1247c9910>
+2026-02-11 16:01:47 | ERROR    | asyncio:default_exception_handler:1833 - Unclosed connector
+connections: ['deque([(<aiohttp.client_proto.ResponseHandler object at 0x1247ba4b0>, 17870.911206083)])']
+connector: <aiohttp.connector.TCPConnector object at 0x1247cbf80>
+2026-02-11 16:01:47 | INFO     | app.api.routes:send_message_handler:30 - Успешно отправлено: test2
+2026-02-11 16:01:47 | WARNING  | slowapi:__evaluate_limits:510 - ratelimit 5 per 1 minute (127.0.0.1) exceeded at endpoint: /send-message
+2026-02-11 16:01:47 | WARNING  | slowapi:__evaluate_limits:510 - ratelimit 5 per 1 minute (127.0.0.1) exceeded at endpoint: /send-message
+2026-02-11 16:01:47 | WARNING  | slowapi:__evaluate_limits:510 - ratelimit 5 per 1 minute (127.0.0.1) exceeded at endpoint: /send-message
+2026-02-11 16:01:47 | WARNING  | slowapi:__evaluate_limits:510 - ratelimit 5 per 1 minute (127.0.0.1) exceeded at endpoint: /send-message
+2026-02-11 16:01:48 | WARNING  | slowapi:__evaluate_limits:510 - ratelimit 5 per 1 minute (127.0.0.1) exceeded at endpoint: /send-message
+2026-02-11 16:01:48 | WARNING  | slowapi:__evaluate_limits:510 - ratelimit 5 per 1 minute (127.0.0.1) exceeded at endpoint: /send-message
+2026-02-11 16:01:49 | WARNING  | slowapi:__evaluate_limits:510 - ratelimit 5 per 1 minute (127.0.0.1) exceeded at endpoint: /send-message
+2026-02-11 16:02:06 | INFO     | app.core.logger:setup_logger:33 - Logger initialized with level: DEBUG
+2026-02-11 16:02:06 | INFO     | app.core.logger:<module>:11 - Bot started... System initializing.
+2026-02-11 16:03:29 | INFO     | app.core.logger:setup_logger:33 - Logger initialized with level: DEBUG
+2026-02-11 16:03:29 | INFO     | app.core.logger:<module>:11 - Bot started... System initializing.
+2026-02-11 16:03:32 | INFO     | app.api.routes:send_message_handler:25 - Получен запрос на отправку (срез): test2
+2026-02-11 16:03:32 | ERROR    | root:send_to_group:17 - Ошибка при отправке: Telegram server says - Flood control exceeded on method 'Close'. Retry in 342 seconds.
+Original description: Too Many Requests: retry after 342
+(background on this error at: https://core.telegram.org/bots/faq#my-bot-is-hitting-limits-how-do-i-avoid-this)
+2026-02-11 16:03:32 | INFO     | app.api.routes:send_message_handler:30 - Успешно отправлено: test2
+2026-02-11 16:03:38 | ERROR    | asyncio:default_exception_handler:1833 - Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x11414d8b0>
+2026-02-11 16:03:38 | ERROR    | asyncio:default_exception_handler:1833 - Unclosed connector
+connections: ['deque([(<aiohttp.client_proto.ResponseHandler object at 0x1150ba810>, 17976.22788075)])']
+connector: <aiohttp.connector.TCPConnector object at 0x1150c9b20>
+2026-02-11 16:03:54 | INFO     | app.core.logger:setup_logger:33 - Logger initialized with level: DEBUG
+2026-02-11 16:03:54 | INFO     | app.core.logger:<module>:11 - Bot started... System initializing.
+2026-02-11 16:03:55 | INFO     | app.api.routes:send_message_handler:25 - Получен запрос на отправку (срез): test2
+2026-02-11 16:03:56 | INFO     | app.api.routes:send_message_handler:30 - Успешно отправлено: test2
+2026-02-11 16:05:27 | ERROR    | asyncio:default_exception_handler:1833 - Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x111370b60>
+2026-03-11 18:33:07 | INFO     | app.core.logger:setup_logger:33 - Logger initialized with level: DEBUG
+2026-03-11 18:33:07 | INFO     | app.core.logger:<module>:11 - Bot started... System initializing.
+2026-03-11 18:34:56 | INFO     | app.core.logger:setup_logger:33 - Logger initialized with level: DEBUG
+2026-03-11 18:34:56 | INFO     | app.core.logger:<module>:11 - Bot started... System initializing.
